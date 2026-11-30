@@ -4,6 +4,7 @@ dist
 .vite
 coverage
 *.tsbuildinfo
+package-lock.json
 
 # Vite tsc emit next to vite.config.ts (source is vite.config.ts)
 vite.config.js
