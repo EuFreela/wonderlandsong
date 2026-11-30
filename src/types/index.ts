@@ -99,6 +99,10 @@ export type ProjectDetail = {
   spotifyLabel?: string;
   youtubeUrl?: string;
   youtubeLabel?: string;
+  /** Official website URL for the project. */
+  officialWebsiteUrl?: string;
+  /** Label for the official website button (default: "Site Oficial"). */
+  officialWebsiteLabel?: string;
   /** Footer line under Wonderland Song. */
   footerNote?: string;
   /** Shown when the albums gallery is empty. */

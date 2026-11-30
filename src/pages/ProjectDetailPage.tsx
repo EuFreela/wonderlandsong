@@ -8,6 +8,7 @@ import {
 } from '../components/ui/RichTextWithLinks';
 import SpotifyIcon from '../components/ui/SpotifyIcon';
 import YouTubeIcon from '../components/ui/YouTubeIcon';
+import { GlobeIcon } from '../components/ui/Icons';
 import { absoluteUrl, SITE_LAST_UPDATED_LABEL } from '../config/site';
 import {
   getProjectAlbums,
@@ -26,6 +27,9 @@ const spotifyClassName =
 
 const youtubeClassName =
   'inline-flex min-h-[44px] items-center justify-center gap-2.5 rounded-full bg-[#FF0000] px-6 text-[0.72rem] font-bold uppercase tracking-[0.12em] text-white shadow-md transition duration-200 hover:scale-[1.02] hover:bg-[#ff2a2a] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF0000]';
+
+const websiteClassName =
+  'inline-flex min-h-[44px] items-center justify-center gap-2.5 rounded-full bg-[#05030a] border border-white/20 px-6 text-[0.72rem] font-bold uppercase tracking-[0.12em] text-white shadow-md transition duration-200 hover:scale-[1.02] hover:bg-white/10 hover:border-white/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white';
 
 /**
  * Shared project layout: hero, album gallery, history, listen links.
@@ -55,6 +59,8 @@ export function ProjectDetailView({ project, albums }: ProjectDetailViewProps) {
     spotifyLabel,
     youtubeUrl,
     youtubeLabel,
+    officialWebsiteUrl,
+    officialWebsiteLabel,
     footerNote,
     albumsEmptyMessage,
   } = project;
@@ -346,6 +352,18 @@ export function ProjectDetailView({ project, albums }: ProjectDetailViewProps) {
                   >
                     <YouTubeIcon size={20} />
                     {youtubeLabel || 'YouTube'}
+                  </a>
+                ) : null}
+
+                {officialWebsiteUrl ? (
+                  <a
+                    href={officialWebsiteUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={websiteClassName}
+                  >
+                    <GlobeIcon size={20} />
+                    {officialWebsiteLabel || 'Site Oficial'}
                   </a>
                 ) : null}
 

@@ -357,6 +357,8 @@ export const helenaSon: ProjectDetail = {
     'Do Guitar Pro em Passos ao Genesis em 2025: Helena’s Son é grunge que carrega memória, a denúncia da injustiça e a perseverança de quem retorna à composição.',
   spotifyUrl: 'https://open.spotify.com/intl-pt/artist/3w2iPAIrdoXXzJ38C59np8',
   spotifyLabel: 'Ouvir no Spotify',
+  officialWebsiteUrl: 'https://helena-son.vercel.app/',
+  officialWebsiteLabel: 'Site Oficial',
 };
 
 /**
