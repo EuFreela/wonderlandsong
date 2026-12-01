@@ -281,7 +281,7 @@ export const helenaSon: ProjectDetail = {
   slug: 'helena-son',
   title: "Helena's Son",
   category: 'Grunge',
-  image: '/images/hs2.webp',
+  image: '/images/helena-son-band.webp',
   imagePositionMobile: 'center 22%',
   tagline:
     'Projeto grunge inspirado em Alice in Chains: tristeza, raiva, amor e o cotidiano em sonoridade densa e crua.',

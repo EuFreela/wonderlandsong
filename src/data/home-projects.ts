@@ -49,7 +49,7 @@ export const projects: Project[] = [
     id: 'project-5',
     category: 'Grunge',
     title: 'Helena Son',
-    image: '/images/hs2.webp',
+    image: '/images/helena-son-band.webp',
     imagePositionMobile: 'center 22%',
     headerTone: 'light',
     href: '/projects/helena-son',
