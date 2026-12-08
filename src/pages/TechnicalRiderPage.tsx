@@ -394,7 +394,7 @@ function TechnicalRiderPage() {
                             </tr>
                             <tr>
                               <td className="py-3 text-white/70">Sustain</td>
-                              <td className="py-3 text-white/70 text-right">2 horas</td>
+                              <td className="py-3 text-white/70 text-right">9 horas</td>
                             </tr>
                           </tbody>
                         </table>
@@ -435,7 +435,7 @@ function TechnicalRiderPage() {
                           <tbody>
                             <tr className="border-b border-white/10">
                               <td className="py-3 text-white/70">Rate</td>
-                              <td className="py-3 text-white/70 text-right">9 horas</td>
+                              <td className="py-3 text-white/70 text-right">12 horas</td>
                             </tr>
                             <tr className="border-b border-white/10">
                               <td className="py-3 text-white/70">Color</td>
