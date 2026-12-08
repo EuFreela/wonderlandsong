@@ -9,6 +9,7 @@ import HomePage from './pages/HomePage';
 
 const ProjectDetailPage = lazy(() => import('./pages/ProjectDetailPage'));
 const BunnyAlbumPage = lazy(() => import('./pages/BunnyAlbumPage'));
+const TechnicalRiderPage = lazy(() => import('./pages/TechnicalRiderPage'));
 const ComingSoonPage = lazy(() => import('./pages/ComingSoonPage'));
 
 function App() {
@@ -22,6 +23,10 @@ function App() {
           <Route
             path="/projects/:projectSlug/albums/:albumSlug"
             element={<BunnyAlbumPage />}
+          />
+          <Route
+            path="/projects/:projectSlug/albums/:albumSlug/technical-rider"
+            element={<TechnicalRiderPage />}
           />
           <Route path="/projects/:projectSlug" element={<ProjectDetailPage />} />
           {/* Any missing page route shows the bunny-at-work fallback */}

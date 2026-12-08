@@ -8,6 +8,7 @@ export function getPublicSitePaths(): string[] {
     paths.add(`/projects/${slug}`);
     for (const album of getProjectAlbums(slug)) {
       paths.add(`/projects/${slug}/albums/${album.slug}`);
+      paths.add(`/projects/${slug}/albums/${album.slug}/technical-rider`);
     }
   }
 
