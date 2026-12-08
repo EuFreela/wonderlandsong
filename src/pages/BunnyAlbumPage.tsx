@@ -219,6 +219,14 @@ function BunnyAlbumPage() {
                     Easter Eggs
                   </button>
                 ) : null}
+                {album.slug === 'plastic-grace' ? (
+                  <Link
+                    to={`${projectBase}/albums/${album.slug}/technical-rider`}
+                    className={secondaryLinkClassName}
+                  >
+                    Technical Rider
+                  </Link>
+                ) : null}
               </div>
             </div>
           </div>
